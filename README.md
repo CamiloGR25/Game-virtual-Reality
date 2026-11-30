@@ -5,7 +5,7 @@ Juego de realidad virtual hecho en **Unity 2022.3.52f1** (URP + XR Interaction T
 Escenas del build: `Castillo` → `Juego` → `GameOver`.
 
 ## Descargar y jugar
-El ejecutable está en [`Builds/VRRoom-v2.3.apk`](Builds/VRRoom-v2.3.apk) (versión 2.3).
+⬇️ **[Descargar VRRoom-v2.3.apk](https://github.com/CamiloGR25/Game-virtual-Reality/releases/latest)** desde la página de Releases (también está en [`Builds/`](Builds/VRRoom-v2.3.apk) vía Git LFS).
 
 1. Activa el **modo desarrollador** en tu Quest.
 2. Conéctalo al PC e instala el APK con [SideQuest](https://sidequestvr.com/) o con `adb install VRRoom-v2.3.apk`.
